@@ -1,0 +1,36 @@
+.network-status{
+    margin:30px 0;
+}
+
+.network-status h3{
+    color:#2563eb;
+    margin-bottom:20px;
+}
+
+.status-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+}
+
+.status-card{
+    background:#fff;
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0 6px 15px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.status-card:hover{
+    transform:translateY(-5px);
+}
+
+.status-title{
+    color:#777;
+    font-size:14px;
+}
+
+.status-card h2{
+    margin-top:10px;
+    color:#1d4ed8;
+}
